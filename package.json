@@ -1,0 +1,33 @@
+{
+  "name": "cline-email-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "email-mcp.js",
+  "description": "Auto-setup email MCP server for Cline",
+  "scripts": {
+    "setup": "node setup-cline.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cline",
+    "mcp",
+    "email",
+    "notification",
+    "auto-setup"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "nodemailer": "^7.0.5",
+    "inquirer": "^9.2.11",
+    "zod": "^3.22.4"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anselmwang/cline-email-mcp.git"
+  }
+}
